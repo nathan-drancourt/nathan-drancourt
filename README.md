@@ -1,5 +1,7 @@
 # Nathan Drancourt
 
+![Aperçu du dépôt nathan-drancourt](docs/banner.png)
+
 Administrateur systèmes et réseaux junior, disponible immédiatement au Mans.
 
 Bachelor Administrateur Systèmes et Réseaux (CESI Le Mans) et 12 mois d'alternance à l'Automobile Club de l'Ouest. Je construis des outils d'administration, de supervision et d'automatisation, et je les documente pour que l'équipe puisse les reprendre sans moi.
